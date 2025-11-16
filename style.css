@@ -1,0 +1,239 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #fff;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 500;
+    color: #ff6b3d;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links li {
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.btn,
+.btn-outline,
+.btn-orange {
+    padding: 8px 15px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn {
+    background: #eee;
+}
+
+
+.btn-outline {
+    border: 1px solid #999;
+    background: white;
+}
+
+.btn-orange {
+    background: #ff6b3d;
+    color: white;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-img {
+    margin-bottom: 50px;
+}
+
+.hero-text {
+    width: 50%;
+    padding: 150px;
+
+}
+
+.hero-text h1 {
+    font-size: 40px;
+    line-height: 1.3;
+}
+
+.orange-1 {
+    color: rgb(245, 43, 43);
+}
+
+.orange {
+    background-color: rgb(235, 63, 63);
+}
+
+.hero-text p {
+    margin-top: 20px;
+    color: #555;
+}
+
+.hero-img img {
+    width: 480px;
+    border-radius: 10px;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 20px;
+}
+
+.stat-box {
+    text-align: center;
+}
+
+.stat-box h2 {
+    color: #ff6b3d;
+    font-size: 24px;
+}
+
+.schools-section {
+    width: 100%;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.schools-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+}
+
+.school-card {
+    text-align: left;
+}
+
+.school-card img {
+    width: 400px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.school-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.school-card p {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.5;
+}
+
+
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+    }
+
+    .hero-img img {
+        width: 90%;
+        margin-top: 20px;
+    }
+
+    .stats {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .schools-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px 15px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .hero-text h1 {
+        font-size: 26px;
+    }
+
+    .hero-img img {
+        width: 100%;
+        margin-top: 15px;
+    }
+
+    .stats {
+        padding: 20px 10px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .section-title {
+        font-size: 26px;
+    }
+
+    .school-card img {
+        height: 180px;
+    }
+}
